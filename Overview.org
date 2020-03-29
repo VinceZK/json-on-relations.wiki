@@ -1,4 +1,4 @@
-JSON-On-Relations is a business entity modeling framework built upon REST.
+JSON-On-Relations is a business entity framework built upon REST.
  
 Usually, we model and store business entities in relational databases. 
 However, there seems to be not much good frameworks 
