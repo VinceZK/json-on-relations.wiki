@@ -3,34 +3,34 @@ An entity instance can be represented in JSON. The JSON is not just a format, bu
 In the instance detail page, you can check the JSON by clicking the button 'Display in JSON'. Then a dialog will popup to show the instance detail in JSON format. 
 ![JSON of a person instance](https://github.com/VinceZK/json-on-relations/blob/master/img/JSONPersonInstance.png)
 
-If you copy the JSON above into a HTTP request, then you will get a new person created in DB. Just like bellow:
+If you copy the JSON above into a HTTP request, then you will get a new person created in DB. Just like below:
 
-``` javascript
-POST http://localhost:3001/api/entity
+``` http request
+POST http://localhost:3000/api/entity
 Accept: */*
 Cache-Control: no-cache
 Content-Type: application/json
 
 { "ENTITY_ID": "person",
-  "person": {"HEIGHT": "170", "GENDER": "male", "FINGER_PRINT": "CA67DE15727C72961EB4B6B59B76743E", 
-             "HOBBY":"Reading, Movie, Coding", "TYPE": "employee"},
-  "r_employee": {"USER_ID": "DH001", "COMPANY_ID":"DarkHouse", "DEPARTMENT_ID": "Development", "TITLE": 
-                 "Developer", "GENDER":"Male"}
-  "r_address": [
-     {"COUNTRY": "China", "CITY":"Shanghai", "POSTCODE": "999999",
-      "ADDRESS_VALUE":"Room #999, Building #99, XXXX Road #999",
-      "TYPE": "Current Live", "PRIMARY":1},
-     {"COUNTRY": "China", "CITY":"Seasaw", "POSTCODE": "888888",
-      "ADDRESS_VALUE" : "West Valley Lake",
-      "TYPE": "Born Place", "PRIMARY":0}],
-  "relationships":[ ]
+  "person": {"HEIGHT": "180", "GENDER": "male", "HOBBY":"Reading, Movie, Coding", "TYPE": "employee", "SYSTEM_ACCESS": "portal"},
+  "r_user": {"USER_ID": "DH999", "USER_NAME":"John", "DISPLAY_NAME": "John Wu"},
+  "r_email": [{"EMAIL": "dh999@hotmail.com", "TYPE": "private", "PRIMARY":1}],
+  "r_employee": {"USER_ID": "DH999", "COMPANY_ID":"Darkhouse", "DEPARTMENT_ID":"Development","TITLE":"Developer"},
+  "relationships":[
+    { "RELATIONSHIP_ID": "rs_user_role",
+      "values":[
+        { "SYNCED":0, "action": "add",
+          "PARTNER_INSTANCES":[
+            {"ENTITY_ID":"system_role", "ROLE_ID":"system_role", "INSTANCE_GUID":"5F50DE92743683E1ED7F964E5B9F6167"}]}
+      ]
+    }]
 }
 ```  
 
 If you want to change the TITLE of an employee(person) from "Developer" to "Architect", then:
 
-```
-PUT http://localhost:3001/api/entity
+``` http request
+PUT http://localhost:3000/api/entity
 Accept: */*
 Cache-Control: no-cache
 Content-Type: application/json
@@ -41,10 +41,10 @@ Content-Type: application/json
 }
 ```  
 
-Want to add a new address? just do it in this way:
+If you want to add a new address to an employee, then:
 
-``` javascript
-PUT http://localhost:3001/api/entity
+``` http request
+PUT http://localhost:3000/api/entity
 Accept: */*
 Cache-Control: no-cache
 Content-Type: application/json
@@ -57,4 +57,4 @@ Content-Type: application/json
       "TYPE": "Office", "PRIMARY":0}
       ]
 }
-```  
+```
