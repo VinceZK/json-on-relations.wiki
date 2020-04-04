@@ -11,18 +11,17 @@ You can access the hosted websites to experience yourself first.
    ```
 2. Create the database in MySQL: 
 
-   After you install MySQL, copy file "node_modules/json-on-relations/MDB.sql" to your sql console and execute. 
-   The script will create database "MDB" which contains all the tables and the data.
+   After you installed MySQL, copy file "node_modules/json-on-relations/MDB.sql" to your sql console and execute. 
+   The script will create database 'MDB' which contains all the tables and the data.
    
-   Please also create a DB user 'nodejs' with password 'nodejs'. 
-   By default, Portal uses credential 'nodejs/nodejs' to connect MySql at port 3306. 
-   You can of course change the default settings. Please refer the next step.
-   
+   Please also create a DB user with full permission on data definition and manipulation. 
+   The DB user will be used for JOR to connect with MySQL.
+
 3. In your NodeJS project:
 
-   Copy the folder `node_modules/json-on-relations/dist` and its belongings to the project root. 
+   Copy the folder `node_modules/json-on-relations/dist` and its belongings to your project root. 
  
-   Create `server.js` in the project root with following codes:
+   Create `server.js` in your project root with following codes:
    ```javascript
    const express = require('express');
    const app = express();
