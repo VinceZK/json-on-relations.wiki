@@ -1,8 +1,29 @@
-Following APIs are opened in the default route table. These examples are also listed in the 'test/test_api.http'. 
-### Create a person instance
+All active RESTful endpoints can be found in `./server/routes.js`.
+This page gives documentation and examples to each endpoint.
 
-```
-POST http://localhost:3001/api/entity
+All the endpoints share the same error handling. When error(s) happens, 
+error(s) will be returned in following JSON format(just an example):
+```json
+[ 
+  { msgCat: 'GENERAL', msgName: 'GENERAL_ERROR', msgType: 'E', 
+    msgShortText: 'Error happened', msgLongText: 'Error happened', showLongText: false }
+]
+``` 
+
+### Create an instance
+The input JSON should be a correct representation of an given entity, which means:
+1. It must have a valid 'ENTITY_ID';
+2. No 'INSTANCE_GUID' is given, as it will be given by JOR and returned when successfully created;
+3. All mandatory Relations(with cardinality equals '[1..1]' or '[1..n]') are given;
+4. If Relationship is given, the partner instance should be valid;
+5. A lot of other checks, like foreign key, relation validity, relationship validity, primary key missing, and so on.
+
+If any error happened, the instance will not be saved in DB, and error messages will be returned. 
+Otherwise, the return is then JSON of the instance with INSTANCE_GUID.
+
+Example:
+```http request
+POST http://localhost:3000/api/entity
 Accept: */*
 Cache-Control: no-cache
 Content-Type: application/json
@@ -23,16 +44,22 @@ Content-Type: application/json
 }
 ```    
 
-### Change a person instance
-The reserved field "action" is introduced for each relation. Its value could be "update", "add", and "delete".
+### Change an instance
+The given JSON contains the attributes that are required for change, 
+as well as those primary key attributes which are used for identifying a tuple.
+Both ENTITY_ID and INSTANCE_ID must be given. 
+The reserved field "action" is introduced for each relation tuple. 
+Its value could be one of the following: "update", "add", and "delete".
 
-The example will do the following changes:
-1) Update the HEIGHT and HOBBY of "person" relation;
-2) Update the USER_NAME of "r_user" relation;
-3) Add a new email address;
-4) Add a new relationship to "system_role".
+If any error happened, the change will not be saved in DB, and error messages will be returned.
+Otherwise, no error message means success. 
 
-```
+The example below will do the following changes:
+1. Update the HEIGHT and HOBBY of "person" relation;
+2. Update the USER_NAME of "r_user" relation;
+3. Add a new email address;
+4. Add a new relationship to "system_role".
+```http request
 PUT http://localhost:3001/api/entity
 Accept: */*
 Cache-Control: no-cache
@@ -65,7 +92,7 @@ Content-Type: application/json
 }
 ```
 
-### Overwrite a person instance
+### Overwrite an instance
 The API overwrites an instance as a whole with a given JSON object. 
 Those appeared relations are updated with new values. 
 Those not appeared will be deleted.

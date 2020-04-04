@@ -1,4 +1,4 @@
-An entity instance can be represented in JSON. The JSON is not just a format, but also a message that can be communicated between Client with Server, or even end to end in integration scenarios.
+An entity instance can be represented in JSON. The JSON is not just a format, but also a message that can be communicated between Client and Server, or even end to end in integration scenarios.
 
 In the instance detail page, you can check the JSON by clicking the button 'Display in JSON'. Then a dialog will popup to show the instance detail in JSON format. 
 ![JSON of a person instance](https://github.com/VinceZK/json-on-relations/blob/master/img/JSONPersonInstance.png)
