@@ -192,7 +192,7 @@ Apart from INSTANCE GUID, we usually use business ID to identify an instance.
 For example, USER_ID is one of the business identification of a person entity,
 which belongs to the relation "r_employee".
 You need to make sure the business ID can uniquely identify the entity, 
-otherwise it will return the first hit that matches this ID.
+otherwise, it will return the first hit that matches this ID.
 The return is a complete instance in JSON if successful.
 
 Example:
@@ -209,7 +209,7 @@ Content-Type: application/json
 ```
 
 ### Get pieces of an instance through its business ID
-The endpoint behaves similar to [Get pieces of an instance by UUID](### Get pieces of an instance by UUID),
+The endpoint behaves similar to [[### Get pieces of an instance by UUID]],
 except it uses business ID.
 
 Example 1:
