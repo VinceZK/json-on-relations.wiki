@@ -8,4 +8,9 @@
 - [[RESTful Endpoints]]
 - [[User AddIn and Function]]
 - [[JOR Concept]]
-
+   - [[Data Domain]]
+   - [[Data Element]]
+   - [[Relation]]
+   - [[Role]]
+   - [[Entity]]
+   - [[Relationship]]
