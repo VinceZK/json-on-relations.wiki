@@ -7,7 +7,7 @@ Another more specific example in accounting is to auto generate tax line items w
 With such kinds of specific logic, a framework can hardly do everything for you.
 However, a good framework can help you focus on writing your domain specific logic. 
 That is to say, you don't need to care about or worry about how the data is persisted, 
-how the incoming requests are routed, how the security is ensured, and so on.
+how the incoming requests are routed, and how the security is ensured.
 
 ## User AddIn
 User AddIn allows you to enhance existing business logic.
