@@ -2,4 +2,9 @@
 - [[Getting Started]]
    - [[Setup]]
    - [[Define Entity]]
+   - [[Browse Entity]]
+   - [[Compose JSON Message]]
+   - [[Build Apps]]
+- [[RESTful Endpoints]]
+- [[JOR Concept]]
 
