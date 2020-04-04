@@ -1,6 +1,6 @@
 Each entity instance can be represented as a JSON file. 
-And the JSON is not just an simple data format, but also a message that can be communicated with the server end. 
-![JSON format of a person instance](img/JSONPersonInstance.png)
+And the JSON is not just a simple data format, but also a message that can be communicated with the server end. 
+![JSON format of a person instance](https://github.com/VinceZK/json-on-relations/blob/master/img/JSONPersonInstance.png)
 
 If you want to create a new person instance, just post the message like bellow:
 
@@ -40,7 +40,7 @@ Content-Type: application/json
 
 Want to add a new address? just do it in this way:
 
-```
+``` javascript
 PUT http://localhost:3001/api/entity
 Accept: */*
 Cache-Control: no-cache
