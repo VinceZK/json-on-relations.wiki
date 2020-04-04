@@ -3,8 +3,7 @@ An entity instance can be represented in JSON. The JSON is not just a format, bu
 In the instance detail page, you can check the JSON by clicking the button 'Display in JSON'. Then a dialog will popup to show the instance detail in JSON format. 
 ![JSON of a person instance](https://github.com/VinceZK/json-on-relations/blob/master/img/JSONPersonInstance.png)
 
-If you copy the JSON above into a HTTP request, then you will get a new person created in DB. Just like below:
-
+If you copy the above JSON into a HTTP request, then you will get a new person created in DB. Just like below:
 ``` http request
 POST http://localhost:3000/api/entity
 Accept: */*
@@ -28,7 +27,6 @@ Content-Type: application/json
 ```  
 
 If you want to change the TITLE of an employee(person) from "Developer" to "Architect", then:
-
 ``` http request
 PUT http://localhost:3000/api/entity
 Accept: */*
@@ -39,14 +37,15 @@ Content-Type: application/json
   "INSTANCE_GUID": "2FBE7490E10F11E8A90957FA46F2CECA",
   "r_employee": {"action": "update", "USER_ID": "DH001", "TITLE": "Architect"},
 }
-```  
+```
+Notice the 'action' attribute, which is reserved to indicate what's the operation to the tuple of a Relation.
+The available values could be 'add', 'update', and 'delete'. If 'action' is not given, by default it means 'add'.
 
 If you want to add a new address to an employee, then:
-
 ``` http request
 PUT http://localhost:3000/api/entity
 Accept: */*
-Cache-Control: no-cache
+Cache-Control: no-cache``````
 Content-Type: application/json
 
 { "ENTITY_ID": "person",
@@ -58,3 +57,5 @@ Content-Type: application/json
       ]
 }
 ```
+
+For a comprehensive list of data manipulation, check [[RESTful Endpoints]].
