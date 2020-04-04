@@ -5,8 +5,8 @@ All the endpoints share the same error handling. When error(s) happens,
 error(s) will be returned in following JSON format(just an example):
 ```json
 [ 
-  { msgCat: 'GENERAL', msgName: 'GENERAL_ERROR', msgType: 'E', 
-    msgShortText: 'Error happened', msgLongText: 'Error happened', showLongText: false }
+  { "msgCat": "GENERAL", "msgName": "GENERAL_ERROR", "msgType": "E", 
+    "msgShortText": "Error happened", "msgLongText": "Error happened", "showLongText": false }
 ]
 ``` 
 
