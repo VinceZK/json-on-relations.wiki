@@ -209,7 +209,7 @@ Content-Type: application/json
 ```
 
 ### Get pieces of an instance through its business ID
-The endpoint behaves similar to [[### Get pieces of an instance by UUID]],
+The endpoint behaves similar to [Get pieces of an instance by UUID](#Get pieces of an instance by UUID),
 except it uses business ID.
 
 Example 1:
