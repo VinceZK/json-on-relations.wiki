@@ -1,1 +1,5 @@
-[[Setup]]
+- [[Setup]]
+- [[Define Entity]]
+- [[Browse Entity]]
+- [[Compose JSON Message]]
+- [[Build Apps]]

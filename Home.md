@@ -6,6 +6,6 @@
    - [[Compose JSON Message]]
    - [[Build Apps]]
 - [[RESTful Endpoints]]
-- [[User AddIn & Function]]
+- [[User AddIn and Function]]
 - [[JOR Concept]]
 
