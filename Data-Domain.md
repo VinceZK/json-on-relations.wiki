@@ -1,8 +1,15 @@
-A data domain adds boundaries to the element data types. 
-For example, you can add maximum length to char types, 
-or give a list of fixed values, like country codes.
-It provides a layer of re-usability on technique level. 
-The boundary takes effect in validating the data when entering both through UI and API.
+Data domain adds boundaries to an element data type. 
+Here, boundaries are additional restrictions like character length, decimal place, 
+allowed pattern, allowed values, and so on.
+For example, you define a data domain for email address, 
+which is a string that follows certain pattens.
+
+Data domain provides a layer of re-usability on technique level.
+It is assigned to data elements which again provides a business level re-usability.
+For example, you may use the email address data domain to create 2 data elements:
+private email, and work email. The 2 email addresses have different labels, 
+but share the same technique boundaries. 
+The boundaries are used to validate the data when entering through UI and API.
 
 ## Create Data Domain
 In the modeling tool, go to the 'Data Domain' tab. 
