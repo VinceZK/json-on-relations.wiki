@@ -3,10 +3,10 @@ Role can group relations and be assigned to entities.
 Entities gain attributes through roles assigned to them. 
 Meanwhile, relationships among entities are also performed by roles.
 
-This can be well analogized in real life. 
-A man gets employed, then he is assigned with employee role,
+This can be well analogized using real life examples. 
+A man gets employed, then he is assigned with the employee role,
 which gives him additional attributes, like, title, department, system user, and so on.
-He then is assigned with husband role when he gets married with a woman. 
+He then is assigned with husband role when he is married with a woman. 
 The marriage relationship is performed by the husband role and the wife role. 
 
 ## Create Role
