@@ -30,8 +30,8 @@ List header text will be displayed when the attributes are shown as columns in a
 Usually, list header text is shorter than label text, 
 as we want a short column header in most of the cases. 
 
-If you use jor-angular to develop UI, 
-label text and list text can be automatically derived, and multiple languages is also supported.
+If you use [jor-angular](https://github.com/VinceZK/json-on-relations/tree/master/projects/jor-angular) to develop UI, 
+label text and list text can be automatically derived with multi-languages.
 This can save you a lot of effort in UI development 
 by delegating texts and languages to the backend entity model.
 ```html

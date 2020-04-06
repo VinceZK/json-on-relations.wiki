@@ -45,7 +45,7 @@ For example, the following regular expression represents all email addresses:
 ```regexp
 ^[a-zA-Z0-9.!#$%&'*+/=?^_`{|}~-]+@[a-zA-Z0-9](?:[a-zA-Z0-9-]{0,61}[a-zA-Z0-9])?(?:\.[a-zA-Z0-9](?:[a-zA-Z0-9-]{0,61}[a-zA-Z0-9])?)*$
 ```
-If you use jor-angular to develop UI, 
+If you use [jor-angular](https://github.com/VinceZK/json-on-relations/tree/master/projects/jor-angular) to develop UI, 
 attributes with this kind of data domain will be validated using the provided regular expression.
 
 Please check the syntax of regular expression in 
@@ -58,7 +58,7 @@ For example, data domain 'MATERIAL_ID' is maintained with entity 'material' and 
 Then, when a sales order item needs a material ID, 
 the value of material ID is checked against relation 'r_good' in the entity 'material'.
 
-If you use jor-angular to develop UI, 
+If you use [jor-angular](https://github.com/VinceZK/json-on-relations/tree/master/projects/jor-angular) to develop UI, 
 attributes with this kind of data domain will be shown with search help button.
 
 ### Value Array and Value Interval
@@ -68,7 +68,7 @@ for example, country codes, currency codes, email types, and so on.
 Besides value array, you can also use value intervals. 
 For example, postcodes may be valid only in a given interval, like from 200000 to 299999.
 
-If you use jor-angular to develop UI, 
+If you use [jor-angular](https://github.com/VinceZK/json-on-relations/tree/master/projects/jor-angular) to develop UI, 
 attributes with value array data domain will be shown as a dropdown list.
 Attributes with value interval will be checked if the input is inside the interval.
 

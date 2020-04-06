@@ -4,7 +4,7 @@ In the instance detail page, you can check the JSON by clicking the button 'Disp
 ![JSON of a person instance](https://github.com/VinceZK/json-on-relations/blob/master/img/JSONPersonInstance.png)
 
 If you copy the above JSON into a HTTP request, then you will get a new person created in DB. Just like below:
-``` http request
+```http request
 POST http://localhost:3000/api/entity
 Accept: */*
 Cache-Control: no-cache
@@ -27,7 +27,7 @@ Content-Type: application/json
 ```  
 
 If you want to change the TITLE of an employee(person) from "Developer" to "Architect", then:
-``` http request
+```http request
 PUT http://localhost:3000/api/entity
 Accept: */*
 Cache-Control: no-cache
@@ -42,7 +42,7 @@ Notice the 'action' attribute, which is reserved to indicate what's the operatio
 The available values could be 'add', 'update', and 'delete'. If 'action' is not given, by default it means 'add'.
 
 If you want to add a new address to an employee, then:
-``` http request
+```http request
 PUT http://localhost:3000/api/entity
 Accept: */*
 Cache-Control: no-cache``````
