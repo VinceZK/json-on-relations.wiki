@@ -1,4 +1,4 @@
-Data domain adds boundaries to an element data type. 
+Data domain describes a set of values by adding boundaries to an element data type. 
 Here, boundaries are additional restrictions like character length, decimal place, 
 allowed patterns, allowed values, and so on.
 For example, you define a data domain for email address, 
