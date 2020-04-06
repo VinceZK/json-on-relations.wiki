@@ -1,15 +1,15 @@
 Data domain adds boundaries to an element data type. 
 Here, boundaries are additional restrictions like character length, decimal place, 
-allowed pattern, allowed values, and so on.
+allowed patterns, allowed values, and so on.
 For example, you define a data domain for email address, 
-which is a string that follows certain pattens.
+which is a string that follows certain patterns.
 
 Data domain provides a layer of re-usability on technique level.
-It is assigned to data elements which again provides a business level re-usability.
-For example, you may use the email address data domain to create 2 data elements:
-private email, and work email. The 2 email addresses have different labels, 
+It is assigned to data elements which provides a business level re-usability.
+For example, you may use the data domain 'email address' to create 2 data elements:
+'private email' and 'work email'. The 2 email addresses have different labels, 
 but share the same technique boundaries. 
-The boundaries are used to validate the data when entering through UI and API.
+The boundaries are used to validate the inputs when it is entered through UI and API.
 
 ## Create Data Domain
 In the modeling tool, go to the 'Data Domain' tab. 
@@ -73,7 +73,7 @@ attributes with value array data domain will be shown as a dropdown list.
 Attributes with value interval will be checked if the input is inside the interval.
 
 ## Change Data Domain
-When you change a data domain, it also triggers changes of the underlying tables in DB.
+When you change a data domain, it also triggers changes of the underlying DB tables.
 However, some changes are incompatible, for example, 
 a char type is changed to integer, or the length is shortened.
 The DB replies the incompatible errors, and you may have to manually correct them.
