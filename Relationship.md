@@ -1,1 +1,1 @@
-to-be-added
+In JOR, relationships are used to connect entities to form a graph.

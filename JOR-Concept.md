@@ -29,7 +29,7 @@ A data domain is used to boundary the value type and range of an attribute.
 For example, data domain "Country" contains all the country codes in the world.
 A data element can be created on a data domain by adding more business semantics like labels, documentations, and so on. 
 
-Each object is elaborated in the corresponding chapter:
+Each artifact is elaborated in the corresponding chapter:
 - [[Data Domain]]
 - [[Data Element]]
 - [[Relation]]

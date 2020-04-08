@@ -20,7 +20,7 @@ Click the '+' button on the top right, you can create a new relation.
 You must give a unique name which should begin with 'r_'. You may also give some description.
 
 ### Attribute
-You add an attribute by assigning a name and a data element.
+You add attributes by assigning name and data element pairs.
 Although not recommended, you can switch to data type mode by clicking the bulb button, 
 which allows you to add an attribute with elementary data types.
 This is designed for some technique attributes 
