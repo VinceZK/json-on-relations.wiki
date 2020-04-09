@@ -14,7 +14,7 @@ The left list shows the 10 latest entities in the system.
 You can run a fuzzy search which filters in names and descriptions.
 Click the '+' button on the top right, you can create a new relationship. 
 
-You must give a unique name, and optionally, some description.
+You must give a unique name started with 'rs_', and optionally, some description.
 
 ### Time Dependent
 In reality, relationships are not permanent. Every relationship will come to an end.
