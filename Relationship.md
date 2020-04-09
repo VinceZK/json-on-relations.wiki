@@ -1,5 +1,5 @@
 In JOR, relationship is used to connect entities to form a graph.
-You can traverse sefrom one entity to other entities through relationships.
+You can traverse from one entity to other entities through relationships.
 A relationship can have attributes, therefore, it is also a relation. 
 
 Relationship is not defined on entities, but on roles. 
