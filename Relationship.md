@@ -77,5 +77,5 @@ Here lists some:
 1. Change a time-dependent relationship to non-time-dependent, or vice versa.
 2. Change a non-singleton relationship to singleton. 
 3. Add or remove roles.
-4. Change the cardinality from '[1..n]' to '[1..1]' 
+4. Change the cardinality from '[1..n]' to '[1..1]'.
 
