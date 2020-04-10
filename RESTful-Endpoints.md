@@ -399,7 +399,7 @@ const operation =
    result: {updateSQLs} // Return Object
 }
 ```
-##### getInstancePieceByGUID
+#### getInstancePieceByGUID
 ```javascript
 const operation = 
 {
