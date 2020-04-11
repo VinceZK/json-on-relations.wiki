@@ -6,10 +6,10 @@ Here also gives some specifications of these functions and objects:
 ### entityDB
 I place entityDB in the first place as it is the middleware between JOR and the DB.
 It encapsulates the DB operations to a certain database. Currently, JOR only supports MySQL. 
-But, later, it can be extended to support other database platforms without impact the main JOR functionalities.
+But, later, it can be extended to support other database platforms without impacting the main JOR functionalities.
 
 'entityDB' provides some useful functions:
-#### entityDB.pool.escape and entityDB.pool.escapeID
+#### entityDB.pool.escape & entityDB.pool.escapeID
 The 2 functions are used when you compose your SQL queries to prevent SQL Injection risks.
 ```javascript
 let selectSQL =  "select INSTANCE_GUID from " + entityDB.pool.escapeId(idAttr.RELATION_ID)
@@ -26,7 +26,7 @@ entityDB.executeSQL(selectSQL, function(err, results){
 ```
 #### doUpdatesParallel
 You use this function to do parallel updates to DB. The updateSQLs are an array of 'update', 'delete' or 'insert' SQL queries.
-If one of the update SQL fails, the all updates involved will be canceled.
+If one of the update SQL fails, then all updates involved will be canceled.
 You use this function if the update SQLs have no dependencies.
 ```javascript
 entityDB.doUpdatesParallel(updateSQLs, function (err) {
@@ -41,7 +41,7 @@ entityDB.doUpdatesParallel(updateSQLs, function (err) {
 #### doUpdatesSeries
 You use this function to do sequential updates to DB. The updateSQLs are an array of 'update', 'delete' or 'insert' SQL.
 If one of the update SQL fails, the all updates involved will be canceled.
-You use this function in case one SQL depends on other SQL's result.
+You use this function if the update SQLs have dependency with each other.
 For example, a 'update' operation may depend on a 'insert' operation.
 ```javascript
 entityDB.doUpdatesSeries(updateSQLs, function (err) {
@@ -78,7 +78,7 @@ entity.getRelationMeta(relationID, function (errs, relationMeta) {
 })
  ```
 
-### getRelationMetaOfEntity,
+### getRelationMetaOfEntity
 Get all relations meta of an entity through its entity ID.
 The return is either error messages or an array of relation meta.
 ```javascript
