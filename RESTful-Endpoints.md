@@ -294,9 +294,10 @@ Cache-Control: no-cache
 
 ### Orchestrate
 You use this endpoint to combine multiple operations in one call. 
-This is useful in some circumstance that multiple instances need to be processed in one transaction.
+This is useful in some circumstances that multiple instances need to be processed in one transaction.
 For example, you want to create 2 people and marry them. 
-You want this transaction to be finished in one call, and if failed, all the operations should be rolled back.
+You want this transaction to be finished in one call.
+And if failed, all the operations should be rolled back.
 
 You achieve above requirement by composing below JSON. It combines 2 "createInstance", 
 with the first one create the male person, and the second one create the female person.

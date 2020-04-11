@@ -7,6 +7,7 @@
    - [[Build Apps]]
 - [[RESTful Endpoints]]
 - [[User AddIn and Function]]
+   - [[Internal Functions]]
 - [[JOR Concept]]
    - [[Data Domain]]
    - [[Data Element]]
