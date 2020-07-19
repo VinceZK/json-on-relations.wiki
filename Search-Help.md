@@ -39,7 +39,7 @@ Specially, in the filter area, you can set the field as display only(Disp) and g
 For example, COMPANY_ID is set as display only and with default value "DARKHOUSE", 
 then in the search help dialog, COMPANY_ID is in gray with the default value 'DARKHOUSE'. 
 
-![Search Help Dialog](/img/SearchHelpDialog.png)
+![Search Help Dialog](https://github.com/VinceZK/json-on-relations/blob/master/img/SearchHelpDialog.png)
 
 ## Change Search Help
 Search helps can be freely changed without data inconsistency concerns. 
