@@ -1,9 +1,9 @@
-Data element adds business semantics to data domains.
+Data Element adds business semantics to data domains.
 With business semantics, usually we mean label texts, 
 as they are usually the first semantic information to users. 
 Besides, other semantics are long texts, search helps, and context parameters. 
 
-Data element provides a layer of re-usability on business level.
+Data Element provides a layer of re-usability on business level.
 Business semantics can be transferred to attributes by assigning data elements 
 when creating relations, entities, or relationships.
 Together with the technique boundaries derived from data domains,
@@ -53,10 +53,10 @@ So you may also give a 'Export Field' to indicate which attribute in the search 
 You assign a parameter name so that the value is carried in a whole user context.
 For example, if you assign 'COMPANY_ID' to a data element, 
 then a value is carried by the parameter when it is first input or changed. 
-Afterwards, wherever you navigate through different UI pages, 
+Afterwards, wherever you navigate through different UIs, 
 as long as the fields have the data element with the parameter,
-the value is always by default inputted.
-This gives users a lot of convenience. Imagine you enter into a search page,
+the value is always entered automatically.
+This gives the users great convenience. Imagine you enter into a search page,
 the company search field is already input with the company ID you are working on.
 
 ## Change Data Element 

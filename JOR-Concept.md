@@ -3,7 +3,7 @@ A relationship is an association among entities. For instance, "marriage" is a r
 
 Details are illustrated in the following diagram:
 
-![Meta Data Model](https://github.com/VinceZK/json-on-relations/blob/master/img/DataModeling.png)
+![Meta Data Model](/img/DataModeling.png)
 
 An Entity can have multiple direct attributes, 
 as well as indirect attributes from the Roles that are assigned to it. 
@@ -32,6 +32,7 @@ A data element can be created on a data domain by adding more business semantics
 Each artifact is elaborated in the corresponding chapter:
 - [[Data Domain]]
 - [[Data Element]]
+- [[Search Help]]
 - [[Relation]]
 - [[Role]]
 - [[Entity]]

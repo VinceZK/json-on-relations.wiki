@@ -11,6 +11,7 @@
 - [[JOR Concept]]
    - [[Data Domain]]
    - [[Data Element]]
+   - [[Search Help]]
    - [[Relation]]
    - [[Role]]
    - [[Entity]]
