@@ -109,6 +109,6 @@ and you can use following services:
 4. **Entity Services**: Generic services allow manipulations on entity instances and metas;
 5. **Reusable Types**: Reusable data types in JOR;
 
-Read the https://github.com/VinceZK/json-on-relations/blob/master/img/ 
+Read the https://github.com/VinceZK/json-on-relations/blob/master/projects/jor-angular/README.md
 for detail.
    

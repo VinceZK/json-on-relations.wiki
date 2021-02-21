@@ -19,7 +19,7 @@ The input JSON should be a correct representation of an given entity, which mean
 5. A lot of other checks, like foreign key, relation validity, relationship validity, primary key missing, and so on.
 
 If any error happened, the instance will not be saved in DB, and error messages will be returned. 
-Otherwise, the return is then JSON of the instance with INSTANCE_GUID.
+Otherwise, the return is the JSON of the instance with INSTANCE_GUID.
 
 Example:
 ```http request
@@ -365,7 +365,7 @@ const operation =
    action: 'createInstance',
    replacements: [], // Optional
    noCommit: true,  // If true, the changes will not committed to DB
-   instance: {} // the to be created instance in JSON
+   instance: {} // the to-be-created instance in JSON
    result: {updatedInstance, updateSQLs} // Return Object
 }
 ```
